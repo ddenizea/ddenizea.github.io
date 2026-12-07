@@ -61,7 +61,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body
   <ul class="facts">
     <li>Unity · C#</li><li>Blender</li>
     <li><span class="en">2nd place, 41 Playlab Game Jam 2026</span><span class="tr">41 Playlab Game Jam 2026 ikincisi</span></li>
-    <li><span class="en">2 jam games · 1 personal project</span><span class="tr">2 jam oyunu · 1 kişisel proje</span></li>
+    <li><span class="en">2 jam games · 2 personal projects</span><span class="tr">2 jam oyunu · 2 kişisel proje</span></li>
   </ul>
 </header>
 
@@ -79,6 +79,11 @@ h2{font:700 1.5rem/1.2 var(--display);margin:0 0 18px;letter-spacing:-.01em}
 .mech li{background:var(--chip);border-radius:6px;padding:3px 9px;font-size:.84rem;margin:0}
 .btn{display:inline-block;font:600 .92rem var(--body);color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:8px;padding:8px 14px}
 .btn:hover{background:var(--accent);color:var(--accent-ink)}
+
+.media{margin:0 0 16px}
+.media video{display:block;width:100%;height:auto;border-radius:8px;background:var(--chip)}
+.media .more{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.card p.lead{margin:0 0 12px}
 .url{display:block;color:var(--muted);font-size:.82rem;margin-top:8px;word-break:break-all}
 </style>
 <main class="wrap">
@@ -91,12 +96,12 @@ h2{font:700 1.5rem/1.2 var(--display);margin:0 0 18px;letter-spacing:-.01em}
       <h3>Unstrung</h3>
       <p class="meta"><span>41 Playlab Game Jam 2026</span><span><span class="en">Team of 3</span><span class="tr">3 kişilik ekip</span></span><span>Unity · C#</span></p>
       <ul class="en">
-        <li><strong>My role:</strong> level designer. I designed the levels and made all the game assets.</li>
+        <li><strong>My role:</strong> level designer. I designed the levels and produced all of the game's assets by directing AI tools.</li>
         <li>Made for the game jam of Kocaeli University Software Club and Kocaeli Teknopark. Three days, theme: Controlling.</li>
         <li>A keyboard rhythm game about a puppet who wants to cut his strings, with mini-games such as chord words, tracing signatures and Simon Says.</li>
       </ul>
       <ul class="tr">
-        <li><strong>Rolüm:</strong> level designer. Bölümleri tasarladım ve oyunun tüm assetlerini hazırladım.</li>
+        <li><strong>Rolüm:</strong> level designer. Bölümleri tasarladım; oyunun tüm assetlerini yapay zekâyı yönlendirerek hazırladım.</li>
         <li>Kocaeli Üniversitesi Yazılım Kulübü ve Kocaeli Teknopark'ın game jam'i için yapıldı. Üç gün, tema: Controlling (kontrol).</li>
         <li>İpini kesmek isteyen bir kuklanın hikâyesini anlatan klavye ritim oyunu; akor gibi kelime yazma, imza çizme ve Simon Says gibi mini oyunlar içerir.</li>
       </ul>
@@ -142,6 +147,35 @@ h2{font:700 1.5rem/1.2 var(--display);margin:0 0 18px;letter-spacing:-.01em}
       </ul>
       <a class="btn" href="https://github.com/ddenizea/KaraPati"><span class="en">View on GitHub</span><span class="tr">GitHub'da gör</span></a>
       <span class="url">github.com/ddenizea/KaraPati</span>
+    </article>
+
+    <article class="card">
+      <span class="badge" style="background:var(--chip);color:var(--ink)"><span class="en">Personal project · In development</span><span class="tr">Kişisel proje · Geliştiriliyor</span></span>
+      <h3>CatDesk</h3>
+      <div class="media">
+        <video autoplay muted loop playsinline preload="metadata" aria-label="CatDesk gameplay"><source src="catdesk-oyun.mp4" type="video/mp4"></video>
+        <div class="more">
+          <video autoplay muted loop playsinline preload="metadata" aria-label="CatDesk celebration"><source src="catdesk-kutlama.mp4" type="video/mp4"></video>
+          <video autoplay muted loop playsinline preload="metadata" aria-label="CatDesk with its owner"><source src="catdesk-sahip.mp4" type="video/mp4"></video>
+        </div>
+      </div>
+      <ul class="mech" aria-label="Tech">
+        <li>Tauri</li><li>TypeScript</li><li>Canvas</li>
+      </ul>
+      <p class="lead en">A pixel-art cat room that lives on the desktop. My three cats (Şeker, Oğlan and Sakız) and my own character live their own lives behind open windows: they sleep, play, and climb onto shelves and window sills. It is a personal project I use myself for now, and I plan to release it as an app later.</p>
+      <p class="lead tr">Masaüstünde yaşayan, piksel sanat bir kedi odası. Üç kedim (Şeker, Oğlan, Sakız) ve kendi karakterim, açık pencerelerin arkasında kendi hayatlarını yaşıyor: uyuyor, oynuyor, raflara ve pencere kenarlarına tırmanıyor. Şu an kendim için kullandığım bir proje; ileride uygulama olarak yayınlamayı planlıyorum.</p>
+      <ul class="en">
+        <li><strong>Platforms and movement:</strong> The cats walk and jump across the floor, shelves, the cat tree, and even the top edges of open app windows.</li>
+        <li><strong>Room layout editor:</strong> Furniture, shelves, windows and hammocks can be dragged into place, so the room can be rebuilt for any desktop.</li>
+        <li><strong>Behaviour design:</strong> Each cat has its own personality and energy. It decides what to do next from the time of day, how tired it is, and the toys in the room.</li>
+        <li>I build it solo with Claude. The artwork was generated with AI from prompts I wrote.</li>
+      </ul>
+      <ul class="tr">
+        <li><strong>Platform ve hareket tasarımı:</strong> Kediler zeminde, raflarda, kedi ağacında ve hatta açık pencerelerin üst kenarlarında dolaşıp zıplıyor.</li>
+        <li><strong>Oda düzeni editörü:</strong> Mobilyalar, raflar, pencereler ve hamaklar sürüklenip yerleştiriliyor; oda her masaüstüne göre yeniden kurulabiliyor.</li>
+        <li><strong>Davranış tasarımı:</strong> Her kedinin kişiliği ve enerjisi var. Ne yapacağına günün saatine, yorgunluğuna ve odadaki oyuncaklara bakarak kendisi karar veriyor.</li>
+        <li>Claude ile tek başıma geliştiriyorum. Çizimleri, kendi yazdığım promptlarla yapay zekâya ürettirdim.</li>
+      </ul>
     </article>
 
   </div>
@@ -200,6 +234,8 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:.85rem}
   var l='en';try{l=localStorage.getItem('lang')||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en')}catch(e){}
   set(l==='tr'?'tr':'en');
   en.addEventListener('click',function(){set('en')});tr.addEventListener('click',function(){set('tr')});
+
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video').forEach(function(v){v.removeAttribute('autoplay');v.pause()})}
 })();
 </script>
 </body>
